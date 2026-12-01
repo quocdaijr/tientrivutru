@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T12:55:57+00:00",
+ "generated_at": "2026-12-01T00:22:46+00:00",
  "disclaimer": "Xổ số là biến cố độc lập. Mỗi kỳ quay reset về 0. Không có số nóng, không có số lạnh. Phần mềm này không dự đoán được gì — nó chỉ tự tin quá mức và tự chấm điểm độ sai của chính mình. Bảng Phong Thần là paper-trading: tiền đốt trên giấy.",
  "games": [
   {
@@ -2334,8 +2334,8 @@
  },
  "council": {
   "upstream": "TauricResearch/TradingAgents@2d17df8da1536c121e4d7395ac5a5dcec9e96d6f",
-  "month": "2026-11",
-  "spent_usd": 0.0,
+  "month": "2026-12",
+  "spent_usd": 0,
   "cap_usd": null,
   "stopped": false,
   "billing": "free",
