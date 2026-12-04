@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-03T01:35:51+00:00",
+  "generated_at": "2026-12-04T03:53:47+00:00",
   "disclaimer": "Paper trading. Xo so la bien co doc lap; ROI am la ket qua dung, khong phai bug.",
   "per_game": {
     "mega645": {
       "game": "mega645",
       "display": "Mega 6/45",
-      "draws_scored": 45,
-      "hits_total": 82,
-      "hits_per_draw_actual": 1.8222,
+      "draws_scored": 46,
+      "hits_total": 85,
+      "hits_per_draw_actual": 1.8478,
       "hits_per_draw_expected": 1.6,
-      "paper_burned_vnd": 415800000,
-      "paper_won_vnd": 175000000,
-      "roi": -0.579125,
-      "paper_won_excluding_jackpot_vnd": 175000000,
-      "roi_excluding_jackpot": -0.579125,
+      "paper_burned_vnd": 425040000,
+      "paper_won_vnd": 177520000,
+      "roi": -0.582345,
+      "paper_won_excluding_jackpot_vnd": 177520000,
+      "roi_excluding_jackpot": -0.582345,
       "prize_counts_total": {
         "first": 7,
         "second": 189,
-        "third": 1610
+        "third": 1694
       },
       "best_draw": {
         "draw_id": "01576",
@@ -37,15 +37,15 @@
     "power655": {
       "game": "power655",
       "display": "Power 6/55",
-      "draws_scored": 45,
+      "draws_scored": 46,
       "hits_total": 64,
-      "hits_per_draw_actual": 1.4222,
+      "hits_per_draw_actual": 1.3913,
       "hits_per_draw_expected": 1.3091,
-      "paper_burned_vnd": 415800000,
+      "paper_burned_vnd": 425040000,
       "paper_won_vnd": 67200000,
-      "roi": -0.838384,
+      "roi": -0.841897,
       "paper_won_excluding_jackpot_vnd": 67200000,
-      "roi_excluding_jackpot": -0.838384,
+      "roi_excluding_jackpot": -0.841897,
       "prize_counts_total": {
         "second": 56,
         "third": 784
