@@ -948,3 +948,4 @@
 {"game": "megamillions", "draw_id": "00948", "date": "2026-11-27", "main": [8, 16, 18, 33, 48], "bonus": 19, "source": "mirror:jbaranski/jeffs-lottery-utils"}
 {"game": "megamillions", "draw_id": "00949", "date": "2026-12-01", "main": [11, 26, 29, 31, 52], "bonus": 10, "source": "mirror:jbaranski/jeffs-lottery-utils"}
 {"game": "megamillions", "draw_id": "00950", "date": "2026-12-04", "main": [10, 17, 23, 33, 49], "bonus": 13, "source": "mirror:jbaranski/jeffs-lottery-utils"}
+{"game": "megamillions", "draw_id": "00951", "date": "2026-12-08", "main": [29, 32, 42, 45, 57], "bonus": 15, "source": "mirror:jbaranski/jeffs-lottery-utils"}
