@@ -1446,3 +1446,4 @@
 {"game": "powerball", "draw_id": "01446", "date": "2026-12-14", "main": [1, 2, 49, 55, 56], "bonus": 11, "source": "mirror:jbaranski/jeffs-lottery-utils"}
 {"game": "powerball", "draw_id": "01447", "date": "2026-12-16", "main": [1, 12, 15, 28, 67], "bonus": 16, "source": "mirror:jbaranski/jeffs-lottery-utils"}
 {"game": "powerball", "draw_id": "01448", "date": "2026-12-19", "main": [6, 50, 54, 58, 66], "bonus": 25, "source": "mirror:jbaranski/jeffs-lottery-utils"}
+{"game": "powerball", "draw_id": "01449", "date": "2026-12-21", "main": [3, 6, 10, 28, 52], "bonus": 8, "source": "mirror:jbaranski/jeffs-lottery-utils"}
