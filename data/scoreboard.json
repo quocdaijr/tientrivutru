@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-30T10:17:18+00:00",
+  "generated_at": "2026-12-31T10:10:46+00:00",
   "disclaimer": "Paper trading. Xo so la bien co doc lap; ROI am la ket qua dung, khong phai bug.",
   "per_game": {
     "mega645": {
       "game": "mega645",
       "display": "Mega 6/45",
-      "draws_scored": 57,
-      "hits_total": 100,
-      "hits_per_draw_actual": 1.7544,
+      "draws_scored": 58,
+      "hits_total": 103,
+      "hits_per_draw_actual": 1.7759,
       "hits_per_draw_expected": 1.6,
-      "paper_burned_vnd": 526680000,
-      "paper_won_vnd": 177520000,
-      "roi": -0.662945,
-      "paper_won_excluding_jackpot_vnd": 177520000,
-      "roi_excluding_jackpot": -0.662945,
+      "paper_burned_vnd": 535920000,
+      "paper_won_vnd": 180040000,
+      "roi": -0.664054,
+      "paper_won_excluding_jackpot_vnd": 180040000,
+      "roi_excluding_jackpot": -0.664054,
       "prize_counts_total": {
         "first": 7,
         "second": 189,
-        "third": 1694
+        "third": 1778
       },
       "best_draw": {
         "draw_id": "01576",
